@@ -1,0 +1,25 @@
+package com.bankaudit.dto;
+
+import java.time.LocalDateTime;
+
+import lombok.Data;
+
+@Data
+public class GetTokenDetailsDTO {
+
+    private String userId;
+    private Integer legalEntityCode;
+    private String unitCode;
+    private String parentUnitCode;
+    private String roleCode;
+    private LocalDateTime loginTime;
+    private LocalDateTime tokenExpirationTime;
+    private String firstName;
+    private String shortName;
+    private String lastName;
+    private String middleName;
+    private String roleName;
+    private String levelCode;
+    private String unitName;
+    private String legalEntityName;
+}

@@ -1,0 +1,26 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//c//**)",
+      "Bash(ls C:/apache-maven*/bin/mvn*)",
+      "Read(//c/Users/DineshValuvalu/Downloads/Finakon-single-codebase-setup/baas-unified-backend/$HOME/.sdkman/candidates/maven/current/bin/**)",
+      "Read(//c/Users/DineshValuvalu/**)",
+      "Bash(find /c/Users/DineshValuvalu -maxdepth 5 -name mvn* -type f)",
+      "Bash(echo $MAVEN_HOME)",
+      "Bash(echo $M2_HOME)",
+      "Bash(echo $PATH)",
+      "Bash(export JAVA_HOME=\"C:/Program Files/Java/jdk-17\")",
+      "Bash(/c/Users/DineshValuvalu/apache-maven-3.9.6/bin/mvn.cmd clean:*)",
+      "Bash(echo \"EXIT CODE: $?\")",
+      "Bash(tasklist)",
+      "Bash(kill -9 52920)",
+      "Bash(kill -9 24888)",
+      "Bash(cmd.exe /c \"taskkill /F /PID 52920\")",
+      "Bash(export PATH=\"/c/Users/DineshValuvalu/apache-maven-3.9.6/bin:$PATH\")",
+      "Bash(mvn install:*)"
+    ],
+    "additionalDirectories": [
+      "C:\\Users\\DineshValuvalu"
+    ]
+  }
+}
